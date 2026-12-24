@@ -1,5 +1,5 @@
 [versions]
-kotlin = "2.2.0"
+kotlin = "2.5.0"
 junit = "4.13.2"
 vanniktech = "0.37.0"
 kover = "0.8.0"
