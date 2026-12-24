@@ -133,7 +133,7 @@ Run the checker and keep its output as evidence. On the baseline report it is
 expected to fail (8 cells instead of 6, unescaped pipes, duplicated sections):
 
 ```bash
-python3 .opencode/skills/consumer-app-test/scripts/check_error_report.py --report "$ART/baseline.md"
+python3 .agents/skills/consumer-app-test/scripts/check_error_report.py --report "$ART/baseline.md"
 ```
 
 ## Step 4 — Run with the checkout under test
@@ -146,7 +146,7 @@ applying project's buildscript classpath. Re-run the same command, save
 `$ART/fixed.md`, then:
 
 ```bash
-python3 .opencode/skills/consumer-app-test/scripts/check_error_report.py --report "$ART/fixed.md"   # must exit 0
+python3 .agents/skills/consumer-app-test/scripts/check_error_report.py --report "$ART/fixed.md"   # must exit 0
 grep -c '^## Analysis:' "$ART/fixed.md"
 grep -n '<injected pattern with escaped pipes>' "$ART/fixed.md"
 ```

@@ -90,7 +90,7 @@ workflow-created commit outside `main`; do not pull or merge that commit.
 
 ## Prepare (Released state only)
 
-Read `.opencode/skills/release-notes/SKILL.md` and follow sections 1–9. Skip
+Read `.agents/skills/release-notes/SKILL.md` and follow sections 1–9. Skip
 its section 10: `trigger-release` owns the commit and push.
 
 - If the user requested a specific version, use it instead of the computed

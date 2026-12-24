@@ -1,6 +1,6 @@
 ---
 name: popcorn-reference
-description: Use as a general reference for the Popcorn Gradle Plugin project — architecture rules, project structure, build configuration, CI/CD, and development workflows. Automatically loaded on session start.
+description: Use as a general reference for the Popcorn Gradle Plugin project — architecture rules, project structure, build configuration, CI/CD, and development workflows.
 ---
 
 # Popcorn Gradle Plugin — Project Reference
