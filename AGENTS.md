@@ -71,7 +71,7 @@ bash scripts/detektcheck.sh                        # Detekt locally (MegaLinter 
 
 Reusable AI assistant skills live in `.agents/skills/<name>/SKILL.md`. Load the matching skill before a task:
 `popcorn-reference`, `build-and-check`, `run-tests`, `validate-architecture`,
-`documentation-review`, `release-notes`, `trigger-release`, `review-pr`,
+`documentation-review`, `release-notes`, `trigger-release`,
 `minimum-requirements`, `consumer-app-test`.
 
 To add a skill, create `.agents/skills/<name>/SKILL.md` with portable `name`
